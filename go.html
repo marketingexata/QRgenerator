@@ -26,7 +26,7 @@ a{display:block;margin-top:16px;background:#1c1c1e;color:#fff;padding:13px;borde
 </div>
 <script>
 // Samakan dengan SCRIPT_URL di index.html
-const SCRIPT_URL = '';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzA1J3A6CPsQPoTDOydfyLjCHeHQ5gRhgg7HHh5WBPhfYsS5H4ODP0PGLTe_Y6FxE-KtQ/exec';
 
 const id = new URLSearchParams(location.search).get('id');
 let p = 0; const set = v => { p = v; document.getElementById('pct').textContent = Math.round(v) + '%'; document.getElementById('arc').style.strokeDashoffset = 226 - 226 * v / 100; };
